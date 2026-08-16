@@ -1,0 +1,5 @@
+Presentation Material/
+data/
+.DS_Store
+venv/
+__pycache__/
