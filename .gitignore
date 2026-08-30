@@ -4,3 +4,7 @@ data/
 venv/
 __pycache__/
 .venv/
+logs/
+output_*/
+reports/
+scripts/generate_term_paper.py
